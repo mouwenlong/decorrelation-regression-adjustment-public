@@ -1,0 +1,7 @@
+# Python 3.11 environment used for the archived manuscript results.
+# The package metadata in pyproject.toml permits newer compatible versions.
+matplotlib==3.8.0
+numpy==1.26.2
+pandas==2.1.4
+scikit-learn==1.3.1
+scipy==1.11.3

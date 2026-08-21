@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the software and the associated article."
+title: "Replication code for A decorrelation method for general regression adjustment in randomized experiments"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/mouwenlong/decorrelation-regression-adjustment-public"
+authors:
+  - family-names: Su
+    given-names: Fangzhou
+  - family-names: Mou
+    given-names: Wenlong
+  - family-names: Ding
+    given-names: Peng
+  - family-names: Wainwright
+    given-names: Martin J.
+keywords:
+  - causal inference
+  - randomized experiments
+  - regression adjustment
+  - reproducibility

@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.matplotlib-cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# OHIE source files and row-level derived data stay local under the NBER
+# user agreement. Only instructions and aggregate expected outputs are tracked.
+data/ohie/raw/
+data/ohie/*.csv
+
+# User-generated runs and reproduced figures. Versioned paper files are kept.
+results/runs/
+figures/reproduced/
